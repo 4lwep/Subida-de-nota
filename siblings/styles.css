@@ -1,0 +1,14 @@
+/*.item {
+  width: 30px;
+  height: 30px;
+  background-color: grey;
+  margin: 20px;
+  margin-left: calc(sibling-index() * 100px);
+}*/
+
+.item {
+  width: calc(sibling-count() * 30px);
+  height: 30px;
+  background-color: grey;
+  margin: 20px;
+}

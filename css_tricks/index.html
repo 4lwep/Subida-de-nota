@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Tricks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--popover-->
+    <button class="popupb" popovertarget="popup">Esto activa un pop up</button>
+    <div id="popup" popover>Esto es un Pop up</div>
+
+    <hr />
+    <!--anchor-->
+    <button class="btn" popovertarget="anch">
+      Otro pop up pero ahora anclado
+    </button>
+    <div id="anch" popover>Este elemento está anclado a otro</div>
+
+    <hr />
+    <!--currentColor-->
+    <div class="card">
+      <div class="bg-img"></div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+
+    <hr />
+    <!--relative colors-->
+    <div class="card2">
+      <div class="bg-img2"></div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+
+    <hr />
+    <!--Balanced text wrap-->
+    <div class="texto-no-balanceado">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae
+      quisquam harum dolorum adipisci quia praesentium consequatur error
+      voluptate eos nesciunt assumenda beatae maxime consectetur quaerat,
+      laboriosam deserunt officiis illo excepturi.
+    </div>
+    <div class="texto-balanceado">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum eum dicta
+      optio tempore, rerum maxime vel similique quas enim nihil quod tenetur
+      necessitatibus labore doloremque doloribus impedit! Id, aperiam repellat.
+    </div>
+
+    <hr />
+    <!--Selector :has()-->
+    <div class="selling">
+      <div class="selling-card">
+        <div>
+          <h1>Título</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+            perspiciatis autem? Hic corrupti quibusdam enim pariatur nam magni,
+            minus explicabo consectetur optio, eaque nobis aperiam neque velit
+            laudantium ipsam autem.
+          </p>
+        </div>
+      </div>
+
+      <div class="selling-card">
+        <div class="recomended">recomended</div>
+        <div>
+          <h1>Título</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+            perspiciatis autem? Hic corrupti quibusdam enim pariatur nam magni,
+            minus explicabo consectetur optio, eaque nobis aperiam neque velit
+            laudantium ipsam autem.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+    <!--Selector :not()-->
+    <div class="lista">
+      <ul>
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+        <li>Elemento 4</li>
+        <li>Elemento 5</li>
+        <li>Elemento 6</li>
+      </ul>
+    </div>
+  </body>
+</html>

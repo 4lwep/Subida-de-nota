@@ -1,0 +1,39 @@
+select {
+  appearance: base-select;
+  background-color: rgb(0, 4, 54);
+  color: white;
+}
+
+::picker(select) {
+  appearance: base-select;
+  background-color: grey;
+  border: 0.25em;
+  margin: 10px;
+  width: 300px;
+}
+
+select::picker-icon {
+  content: "📪";
+  transition: 150ms ease;
+}
+
+select:open::picker-icon {
+  content: "📬";
+  rotate: 360deg;
+}
+
+select option {
+  color: white;
+}
+
+select option:checked {
+  background-color: rgb(0, 4, 54);
+}
+
+select option::checkmark {
+  content: "🌵";
+}
+
+select selectedcontent {
+  color: red;
+}

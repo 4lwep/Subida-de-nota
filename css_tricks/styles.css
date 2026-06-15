@@ -1,0 +1,112 @@
+/*popover*/
+#popup {
+  width: 250px;
+  height: 250px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  align-content: center;
+}
+
+/*anchor*/
+.btn {
+  anchor-name: --btn;
+  margin: 300px;
+}
+
+#anch {
+  position: absolute;
+  position-anchor: --btn;
+  position-area: top left;
+  width: 250px;
+  height: 250px;
+  background-color: grey;
+  color: white;
+  text-align: center;
+  align-content: center;
+}
+
+/*currentColor*/
+.card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 250px;
+  height: 300px;
+  background-color: grey;
+  color: white;
+  border-radius: 0.25em;
+  border: black solid 2px;
+  text-align: center;
+}
+
+.bg-img {
+  width: 230px;
+  height: 130px;
+  background-color: currentColor;
+  margin: 10px;
+}
+
+/*relative colors*/
+.card2 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 250px;
+  height: 300px;
+  background-color: grey;
+  color: white;
+  border-radius: 0.25em;
+  border: black solid 2px;
+  text-align: center;
+}
+
+.bg-img2 {
+  width: 230px;
+  height: 130px;
+  background-color: oklch(from currentColor calc(l - 0.1) c h);
+  margin: 10px;
+}
+
+/*Balanced text wrap*/
+.texto-no-balanceado {
+  width: 500px;
+  height: 500px;
+  border: solid black 2px;
+  text-align: center;
+  align-content: center;
+  margin-bottom: 10px;
+}
+
+.texto-balanceado {
+  width: 500px;
+  height: 500px;
+  border: solid black 2px;
+  text-align: center;
+  align-content: center;
+  text-wrap: balance;
+}
+
+/*Selector :has()*/
+.selling {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  width: 1000px;
+  border: solid black 1px;
+}
+
+.selling-card {
+  width: 250px;
+  border: solid black 1px;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.selling-card:has(.recomended) {
+  background-color: yellow;
+}
+
+.lista li:not(:last-child) {
+  border-bottom: solid 1px black;
+}
